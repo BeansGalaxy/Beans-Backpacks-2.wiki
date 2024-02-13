@@ -1,1 +1,105 @@
-Here is an unfinished page about creating your own Backpacks using any materials, modded or vanilla, with their own custom properties, like the amount of items the backpack can hold, to it being trimmable, fire-resistant, or dyable.
+Adding unique backpacks to the game is handled by vanilla data packs. If you need help getting started creating a data pack, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack). Once you have your data pack created create a .json file under [`data/beansbackpacks/recipes`](Copper%20Backpacks%20Data%2Fdata%2Fbeansbackpacks%2Frecipes). This file will 
+describe the all the backpack's unique data. The name is not important, but should be easily recognizable. For this example, we will add copper backpacks to the game.
+```
+data
+└── beansbackpacks
+    └── recipes
+        └── copper_backpack.json
+```
+
+<h2> Defining Your Data</h2>
+
+
+
+Inside the file you first need to specify the `"type"`. This determines
+where you'll be crafting this backpack and can either be
+`beansbackpacks:crafting` or `beansbackpacks:smithing`.
+
+Next is deciding what items you will use to craft the Backpack. This
+differs between whether it is a crafting or smithing recipe, but 
+`"material"` is _preferably_ the ingredient the backpack is trying to imitate.
+
+| beansbackpacks:crafting        | beansbackpacks:smithing                 |
+|--------------------------------|-----------------------------------------|
+| `"material"`  Primary material | `"template"` Template used for smithing |
+| `"binder"`  Secondary material | `"base"` Item being upgraded            |
+|                                | `"material"` Primary material           |
+
+Finally, define the data. You'll need to define all of these fields for either `"type"`.
+
+| Field          | Definition                                                                                        |
+|----------------|---------------------------------------------------------------------------------------------------|
+| `"name"`       | The default display name for the item                                                             |
+| `"key"`        | Unique identifier for the resources. <br/> Must only use characters a-z A-Z and _                 |
+| `"kind"`       | Determines special properties of a backpack <br/> Must be either `LEATHER`, `METAL` or `UPGRADED` |
+| `"max_stacks"` | How many stacks can a backpack can hold<br/> Note that                                            |
+
+
+<dl>
+<strong>What does <code>"kind"</code> mean?</strong>
+<dd>
+    <code>LEATHER</code> backpacks can be dyed <br>
+    <code>METAL</code> backpacks can be trimmed <br>
+    <code>UPGRADED</code> backpacks can be trimmed and are fire-resistant
+</dd>
+<strong>Note on <code>"max_stacks"</code></strong>
+<dd> 
+    Remember that 4 stacks doesn't seem like much but 256 unique items is almost 
+    10 shulker boxes.If a backpack is too good it could limit creativity.
+</dd>
+</dl>
+
+Now your .json file should look something like this.
+
+```json
+{
+  "type": "beansbackpacks:crafting",
+  "material":  "minecraft:iron_ingot",
+  "binder": "minecraft:phantom_membrane",
+  "name": "Iron Backpack",
+  "key": "iron",
+  "kind": "METAL",
+  "max_stacks": 7
+}
+```
+```json
+{
+  "type": "beansbackpacks:smithing",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "beansbackpacks:metal_backpack",
+  "material": "minecraft:netherite_ingot",
+  "name": "Netherite Backpack",
+  "key": "netherite",
+  "kind": "UPGRADED",
+  "max_stacks": 9
+}
+```
+
+
+<h2> Setting Up Your Resources </h2>
+
+If you are familiar with resource packs then this section will be a breeze. The 
+`"key"` we previously declared is what the game will use to search for the Item Model 
+and the Entity's Texture. 
+
+For example if my `"key"` was `"copper"` then the file tree would look like this.
+
+```
+assets
+└── beansbackpacks
+    ├── models
+    |   └── item
+    |       └── backpack
+    |           └── copper.json
+    └── textures
+        ├── entity
+        |   └── copper.png
+        └── item
+            └── copper_backpack.png
+```
+
+Inside the Json file is just like any ordinary vanilla resource pack except that `layer1` never inherits any dye color.
+
+[HERE](..%2F..%2Fcommon%2Fsrc%2Fmain%2Fresources%2Fassets%2Fbeansbackpacks%2Ftextures)
+are the textures for the backpacks already in the game, and [HERE](Blank%20Textures)
+is where you can find template textures if you would like to start from scratch.
