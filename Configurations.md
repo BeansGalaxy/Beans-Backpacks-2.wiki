@@ -1,1 +1,1 @@
-g
+Here is an example of an unfinished page about the many different configuration options to control the mod for mod pack creators, such as disabling items from being placed into backpacks, to preventing equipping items while the backpack is equipped.
