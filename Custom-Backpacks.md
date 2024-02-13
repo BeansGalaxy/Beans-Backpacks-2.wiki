@@ -1,4 +1,8 @@
-Adding unique backpacks to the game is handled by vanilla data packs. If you need help getting started creating a data pack, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack). Once you have your data pack created create a .json file under [`data/beansbackpacks/recipes`](Copper%20Backpacks%20Data%2Fdata%2Fbeansbackpacks%2Frecipes). This file will 
+Adding unique backpacks to the game is handled by vanilla data and resource packs. It helps to
+think of the resource pack as handling the client or everything we see, and the data pack 
+handling the server or the logic.
+
+If you need help getting started creating a data pack, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack). Once you have your data pack created create a .json file under [`data/beansbackpacks/recipes`](Copper%20Backpacks%20Data%2Fdata%2Fbeansbackpacks%2Frecipes). This file will 
 describe the all the backpack's unique data. The name is not important, but should be easily recognizable. For this example, we will add copper backpacks to the game.
 ```
 data
