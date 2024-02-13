@@ -2,7 +2,7 @@ Adding unique backpacks to the game is handled by vanilla data and resource pack
 think of the resource pack as handling the client or everything we see, and the data pack 
 handling the server or the logic.
 
-If you need help getting started creating a data pack, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack). Once you have your data pack created create a .json file under [`data/beansbackpacks/recipes`](Copper%20Backpacks%20Data%2Fdata%2Fbeansbackpacks%2Frecipes). This file will 
+If you need help getting started creating a data pack, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack). Once you have your data pack created create a .json file under [`data/beansbackpacks/recipes`](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/data/beansbackpacks/recipes). This file will 
 describe the all the backpack's unique data. The name is not important, but should be easily recognizable. For this example, we will add copper backpacks to the game.
 ```
 data
@@ -104,8 +104,9 @@ assets
 
 Inside the Json file is just like any ordinary vanilla resource pack except that `layer1` never inherits any dye color. This is so the latch on the backpack item does not change color with the rest of the backpack.
 
-[HERE](..%2F..%2Fcommon%2Fsrc%2Fmain%2Fresources%2Fassets%2Fbeansbackpacks%2Ftextures)
-are the textures for the backpacks already in the game, and below are template textures if you would like to start from scratch.
+
 
 ![entity](https://github.com/BeansGalaxy/Beans-Backpacks-2/assets/13843299/712dc858-84b0-447f-a748-0383c745e143)
-![item](https://github.com/BeansGalaxy/Beans-Backpacks-2/assets/13843299/6cb366c6-21a6-4ae5-a0e9-262d13ecccfc)
+![item](https://github.com/BeansGalaxy/Beans-Backpacks-2/assets/13843299/6cb366c6-21a6-4ae5-a0e9-262d13ecccfc) <br>
+These are template textures if you would like to start from scratch, and [HERE](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/beansbackpacks/textures)
+are the textures for the backpacks already in the game.
