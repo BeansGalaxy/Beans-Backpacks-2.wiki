@@ -1,1 +1,1 @@
-> If you have any further questions or need clarification, don't be afraid to leave an issue. This is an early draft of the wiki, written by someone who knows this mod inside and out. Some information might not be written clearly enough and I want your help.
+If you have any further questions or need clarification, don't be afraid to leave an issue. This is an early draft of the wiki, written by someone who knows this mod inside and out. Some information might not be written clearly enough and I want your help.
