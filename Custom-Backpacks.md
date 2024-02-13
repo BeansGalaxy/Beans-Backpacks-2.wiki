@@ -102,8 +102,10 @@ assets
             └── copper_backpack.png
 ```
 
-Inside the Json file is just like any ordinary vanilla resource pack except that `layer1` never inherits any dye color.
+Inside the Json file is just like any ordinary vanilla resource pack except that `layer1` never inherits any dye color. This is so the latch on the backpack item does not change color with the rest of the backpack.
 
 [HERE](..%2F..%2Fcommon%2Fsrc%2Fmain%2Fresources%2Fassets%2Fbeansbackpacks%2Ftextures)
-are the textures for the backpacks already in the game, and [HERE](Blank%20Textures)
-is where you can find template textures if you would like to start from scratch.
+are the textures for the backpacks already in the game, and below are template textures if you would like to start from scratch.
+
+![entity](https://github.com/BeansGalaxy/Beans-Backpacks-2/assets/13843299/712dc858-84b0-447f-a748-0383c745e143)
+![item](https://github.com/BeansGalaxy/Beans-Backpacks-2/assets/13843299/6cb366c6-21a6-4ae5-a0e9-262d13ecccfc)
