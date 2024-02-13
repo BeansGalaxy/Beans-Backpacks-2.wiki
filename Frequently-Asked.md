@@ -1,0 +1,1 @@
+Here is an unfinished page about reoccurring questions the community is curious about. This page might answer questions about planned features, the image I want to preserve of the mod, common misunderstandings, or direction to learn more about this mod and its features.
