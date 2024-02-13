@@ -1,3 +1,1 @@
-# Introducing Beans Backpacks!
-
 Originally this mod was meant to be a very lightweight backpack mod, but though adding compatibilities, configuration and more and more features this mod is becoming too complex for a simple ReadMe.md or Curse Forge/Modrinth description. Here you can read more on the functionality of the mod, the configuration options, and creating your own backpacks only using vanilla resource and data packs.
