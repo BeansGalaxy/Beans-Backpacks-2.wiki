@@ -1,0 +1,1 @@
+Here is an unfinished page about creating your own Backpacks using any materials, modded or vanilla, with their own custom properties, like the amount of items the backpack can hold, to it being trimmable, fire-resistant, or dyable.
