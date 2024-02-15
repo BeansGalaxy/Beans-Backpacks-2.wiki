@@ -49,3 +49,9 @@ Backpacks can only be destroyed by fire unless it is a netherite backpack, or th
 ## Customizations
 
 Leather backpacks can be dyed just like leather armor but cannot be washed in cauldrons. Metal backpacks can be used with trims. If another mod adds custom trims, support needs to be added so let me know if any trims from other mods don't work by leaving an issue on github.
+
+## The Elytra
+
+If your looking for a more robust implementation of the elytra, like support for modded elytra-like items, check out [Elytra Slot](https://modrinth.com/mod/elytra-slot/version/6uCj1VmZ)! If you're looking to return elytra's back to taking the chestplate slot, add it to `disables_back_slot`. Check out "Configuring Backpacks and the Back Slot" in [Create Your Own](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/examples/Create%20Your%20Own.md) for a guide.
+
+I plan to tackle a more conclusive elytra implementation in soon to come updates, where you can add modded elytra-like items through config and a new winged backpack. Currently the code is not written to support any other items than the vanilla elytra and makes it rough to add anything on top of it.
