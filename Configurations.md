@@ -1,5 +1,8 @@
-All of the mod's configuration is handled by vanilla data packs. If you need help getting started creating a data pack, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack). Once you have your data pack created
-add the folders so the structure looks like this.
+All of the mod's configuration is handled by vanilla data packs. If you need help getting started creating a data pack, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack). 
+
+## Item Lists
+
+Once you have your data pack created add the folders so the structure looks like this.
 ```
 data
 └── beansbackpacks
@@ -37,3 +40,11 @@ These 3 text files are only a written list of items. Simply add any items, modde
 ```
 minecraft:iron_chestplate, minecraft:golden_chestplate
 ```
+
+By using `!` in front of an item, such as `!minecraft:shulker_box`, removes that item from the list and overrides all other modifications. If you would like to allow shulker boxes to be carried in backpacks add each variant of the boxes to the `blacklist_items` list.
+
+## Adding Modded Trims
+
+If a mod's trim's are not yet supported and you would like to add them yourself, you can simply do so by creating a resource pack and adding the texture's .png to the file path `assets/beansbackpacks/textures/trims/`. 
+
+Note that the backpack model uses a custom texture for each trim that you will need to create. [This](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/examples/Blank%20Textures/entity.png) is a template texture used to get started. Also checkout the [existing trim textures](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/beansbackpacks/textures/trims) for reference. Trim textures use specific gray values to replace with the appropriate material's colors so be sure to use the existing gray values. The `silence` trim pattern has a good range of values.
