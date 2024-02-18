@@ -1,6 +1,6 @@
 - **Is there an option to wear Elytra on the chestplate?**
-  - Yes, you'll have to create a data pack to edit the config of the mod and add the Elytra item to `disables_back_slot`. Check out the [[Item Lists|Configurations#item-lists]] for a guide to do that. <br> <br>
+  - Yes, you'll have to create a data pack to edit the config of the mod and add the Elytra item to `disables_back_slot`. Check out [[Item Lists|Configurations#item-lists]] for a guide to do that. <br> <br>
 - **Backport to Versions Earlier than 1.20.1?**
   - Before I can tackle backporting I first want to get this mod out of beta. After, I have an idea to port only the leather backpack item since trims and decorated pots were added in 1.20. I would like to setup some sort of upgrade system or enchantments so players don't have an overpowered item in the early game/boring item in the late game, but that's far down the road. <br> <br>
 - **My mod adds Custom Trims, but they don't work with your backpacks!** 
-  - I will be adding custom trims to as many mods as I can, in the meantime if a mod is not yet supported you can add them yourself, simply by adding the textures to `assets/beansbackpacks/textures/trims/`. Checkout the [[Adding Modded Trims|Configurations#adding-modded-trims]] for more details. 
+  - I will be adding custom trims to as many mods as I can, in the meantime if a mod is not yet supported you can add them yourself, simply by adding the textures to `assets/beansbackpacks/textures/trims/`. Checkout [[Adding Modded Trims|Configurations#adding-modded-trims]] for more details. 
