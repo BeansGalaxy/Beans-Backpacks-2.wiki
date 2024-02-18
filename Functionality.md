@@ -4,12 +4,12 @@ This is a in-depth guide on **_every_** feature of Bean's Backpacks. I would lik
 So far there are 5 different backpacks, Leather, Iron, Gold, Netherite, and Decorated Pots. Iron and Gold Backpacks are only unique cosmetically, other than how they look they are the same backpack.
 
 <dl>
-<strong>Leather<img align="right" src="https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/images/recipes.gif?raw=true" alt="Back Slot" style="margin:10px"></strong>
+<strong>Leather</strong>
 <dd>
      Holds 4 stacks of items <br>
      Dyable <br>
 </dd>
-<strong>Iron & Gold</strong>
+<strong>Iron & Gold<img align="right" src="https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/images/recipes.gif?raw=true" alt="Back Slot" style="margin:20px"></strong>
 <dd>
      Holds 7 stacks of items <br>
      Trimmable <br>
