@@ -26,29 +26,29 @@ So far there are 5 different backpacks, Leather, Iron, Gold, Netherite, and Deco
      Can only store 1 type of item <br>
      Pot cannot be taken off while items are inside<br>
      Sherds used to craft pots are displayed on the players back<br>
-     On Death, non-64-stacking items (Lava Buckets, Ender Pearls) delete after dropping 108+ stacks for preformance reasons.<br>
+     On Death, non-64-stacking items (Lava Buckets, Ender Pearls) delete after dropping 108+ stacks for performance reasons.<br>
 </dd>
 </dl>
 
 ## Inventory Controls
 
-Place your Backpack item in the new Back Slot, it'll be found in-between the feet of your player and the off-hand slot in the inventory. Fill the backpack by holding items with the cursor and clicking on the backpack, take items by clicking the backpack with an empty cursor. The last item put in will always be the item you grab.
+Place your Backpack item in the new Back Slot, it'll be found in-between the feet of your player and the off-hand slot in the inventory. Fill the backpack by holding items with the cursor and **clicking on the backpack**, take items by clicking the backpack with an empty cursor. The last item put in will always be the item you grab.
 
-To quickly move items between the inventory and the backpack, hold the Backpack Action hotkey + Left Click. The Backpack Action hotkey defaults to the key you have bound to sprint. If you would prefer another key you can change it in the key binds screen. Changing the key bind to anything on the mouse instantly moves the item.
+To quickly move items between the inventory and the backpack, hold the **Backpack Action hotkey + Left Click**. The Backpack Action hotkey defaults to the key you have bound to sprint. If you would prefer another key you can change it in the key binds screen. Changing the key bind to anything on the mouse instantly moves the item.
 
-To take off the backpack while items are inside you must place the backpack into the world while using Hotkey + Right Click on a block or other backpack. If the key bind is bound to the mouse you only need to use the Hotkey button on a block to place it. Right Clicking on a backpack with the hotkey and no other backpack equipped will quickly equip it.
+To take off the backpack while items are inside you must place the backpack into the world while using **Hotkey + Right Click** on a block or other backpack. If the key bind is bound to the mouse you only need to use the Hotkey button on a block to place it. Right Clicking on a backpack with the hotkey and no other backpack equipped will quickly equip it.
 
 ## Placed Backpacks
 
-If you place a Backpack on the side of a block it will hang there until the block is broken or damaged. If you placed it on the top or bottom of a block, or the block it was hanging from is broken, the backpack will react to gravity, pistons, and float in water. Backpacks don't move in flowing liquids so you don't have to worry about it floating away. 
+If you place a Backpack on the side of a block it will hang there until the block is broken or damaged. If you placed it on the top or bottom of a block, or the block it was hanging from is broken, the backpack will react to **gravity, pistons, and float in water**. Backpacks don't move in flowing liquids so you don't have to worry about it floating away. 
 
-Interacting with Backpacks open a menu, hotkey controls are the same except you have access to all of the items stored in the backpack versus only the last item placed inside like in the inventory. Perfect for grabbing something that might have fallen to the bottom.
+Interacting with Backpacks open a menu, hotkey controls are the same except you have access to _**all**_ of the items stored in the backpack versus only the last item placed inside like in the inventory. Perfect for grabbing something that might have fallen to the bottom.
 
-Backpacks can only be destroyed by fire unless it is a netherite backpack, or the player punches the backpack. Punching the backpack works similar to the boat, attacking it twice will break the backpack if you are the player who placed it, if not it takes 3.
+Backpacks can only be destroyed by fire unless it is a netherite backpack, or the player punches the backpack. Punching the backpack works similar to the boat, attacking it twice will break the backpack if you are the player who placed it, _if not_ it takes 3.
 
 ## Customizations
 
-Leather backpacks can be dyed just like leather armor but cannot be washed in cauldrons. Metal backpacks can be used with trims. If another mod adds custom trims, a custom texture needs to be provided so let me know if any trims from other mods don't work by leaving an issue on github. Alternatively you could add them yourself by following the guide [[Adding Modded Trims|Configurations#adding-modded-trims]].
+Leather backpacks can be **dyed** just like leather armor and can be washed in cauldrons. Metal backpacks can be used with **trims**. If another mod adds custom trims, a custom texture needs to be provided so let me know if any trims from other mods don't work by leaving an issue on github. Alternatively you could add them yourself by following the guide [[Adding Modded Trims|Configurations#adding-modded-trims]].
 
 ## The Elytra
 
