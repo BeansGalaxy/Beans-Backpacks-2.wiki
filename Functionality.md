@@ -42,7 +42,7 @@ To take off the backpack while items are inside you must place the backpack into
 
 If you place a Backpack on the side of a block it will hang there until the block is broken or damaged. If you placed it on the top or bottom of a block, or the block it was hanging from is broken, the backpack will react to **gravity, pistons, and float in water**. Backpacks don't move in flowing liquids so you don't have to worry about it floating away. 
 
-Interacting with Backpacks open a menu, hotkey controls are the same except you have access to _**all**_ of the items stored in the backpack versus only the last item placed inside like in the inventory. Perfect for grabbing something that might have fallen to the bottom.
+Interacting with Backpacks open a menu, hotkey controls are the same except you have access _**to all**_ the items stored in the backpack versus _only_ the last item placed inside like in the inventory. Perfect for grabbing something that might have fallen to the bottom.
 
 Backpacks can only be destroyed by fire unless it is a netherite backpack, or the player punches the backpack. Punching the backpack works similar to the boat, attacking it twice will break the backpack if you are the player who placed it, _if not_ it takes 3.
 
