@@ -41,7 +41,7 @@ These 3 text files are only a written list of items. Simply add any items, modde
 minecraft:iron_chestplate, minecraft:golden_chestplate
 ```
 
-By using `!` in front of an item, such as `!minecraft:shulker_box`, removes that item from the list and overrides all other modifications. If you would like to allow shulker boxes to be carried in backpacks add each variant of the boxes to the `blacklist_items` list.
+By using `!` in front of an item, such as `!minecraft:shulker_box`, removes that item from the list and overrides all other modifications. If you would like to allow shulker boxes to be carried in backpacks, add each variant of the boxes to the `blacklist_items` list.
 
 ## Adding Modded Trims
 
