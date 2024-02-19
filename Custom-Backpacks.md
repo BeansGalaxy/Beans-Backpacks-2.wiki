@@ -13,8 +13,6 @@ data
 
 <h2> Defining Your Data</h2>
 
-
-
 Inside the file you first need to specify the `"type"`. This determines
 where you'll be crafting this backpack and can either be
 `beansbackpacks:crafting` or `beansbackpacks:smithing`.
@@ -76,6 +74,15 @@ Now your .json file should look something like this.
   "key": "netherite",
   "kind": "UPGRADED",
   "max_stacks": 9
+}
+```
+
+## Making Backpacks Translatable
+
+The name provided above is only a fallback incase there is no translation provided. In the case that you want to add your own, in the lang file of the given language create the translation `"tooltip.beansbackpacks.name.key"` where `key` is the given key for the backpack. For example, If I would want to add a translation for a copper backpack in english I would write...
+```
+{
+  "tooltip.beansbackpacks.name.copper": "Copper Backpack"
 }
 ```
 
