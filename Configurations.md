@@ -41,18 +41,18 @@ These 3 text files are only a written list of items. Simply add any items, modde
 minecraft:iron_chestplate, minecraft:golden_chestplate
 ```
 
-By using `!` in front of an item, such as `!minecraft:shulker_box`, removes that item from the list and overrides all other modifications. If you would like to allow shulker boxes to be carried in backpacks, add each variant of the boxes to the `blacklist_items` list.
+Using `!` in front of an item, such as `!minecraft:shulker_box`, removes that item from the list and overrides all other modifications. If you would like to allow shulker boxes to be carried in backpacks, add each variant of the boxes to the `blacklist_items` list.
 
 ## Adding Modded Trims
 
 If a mod's trim's are not yet supported and you would like to add them yourself, you can simply do so by creating a resource pack and adding the texture's .png to the file path `assets/beansbackpacks/textures/trims/`. 
 
-Note that the backpack model uses a custom texture for each trim that you will need to create. [This](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/examples/Blank%20Textures/entity.png) is a template texture used to get started. Also checkout the [existing trim textures](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/beansbackpacks/textures/trims) for reference. Trim textures use specific gray values to replace with the appropriate material's colors so be sure to use the existing gray values. The `silence` trim pattern has a good range of values.
+Note that the backpack model uses a custom texture for each trim that you will need to create. [This](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/entity.png) is a template texture used to get started. Also checkout the [existing trim textures](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/beansbackpacks/textures/trims) for reference. Trim textures use specific gray values to replace with the appropriate material's colors. This [`trim_palette`](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/trim_palette.png) file are the values the code references and the values you should use when creating your texture.
 
 ## Translations
 
-This mod is fully translatable, but I only took 3 years of Spanish and failed one of those. If you wanted to help, leave a pull request (or just an issue if you are un-familiar with github) with your .lang file and the language translated to and I will add your translations to the mod. 
+This mod is fully translatable, but I only took 3 years of Spanish and failed one of those. If you wanted to help, leave a pull request (or just an issue if you are un-familiar with github) with your lang file and the language translated to and I will add your translations to the mod. 
 
-Here is the [.lang file](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/beansbackpacks/lang) for the English translation of the mod. Translations are added through resource packs, if you need any help creating one read [Creating a Resource Pack](https://minecraft.wiki/w/Tutorials/Creating_a_resource_pack) on the minecraft wiki. If you're unsure what to name your .lang file, use the in-game locale code according to [this chart](https://minecraft.wiki/w/Language).
+Here is the [lang file](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/beansbackpacks/lang) for the English translation of the mod. Translations are added through resource packs, if you need any help creating one read [Creating a Resource Pack](https://minecraft.wiki/w/Tutorials/Creating_a_resource_pack) on the minecraft wiki. If you're unsure what to name your lang file, use the in-game locale code according to [this chart](https://minecraft.wiki/w/Language).
 
-Looking through the .lang file of my mod you might see symbols like `§7` and `%d`. `§7` is the color translation code used to turn the color of minecraft text a light gray. `%d` is a reference determined by the code, in this case it references the key binds for the Backpack Action hotkey and the Use key.
+Looking through the lang file of my mod you might see symbols like `§7` and `%d`. `§7` is the color translation code used to turn the color of minecraft text a light gray. `%d` is a reference determined by the code, in this case it references the key binds for the Backpack Action hotkey and the Use key.
