@@ -1,7 +1,7 @@
 This is a in-depth guide on **_every_** feature of Bean's Backpacks. I would like mod pack creators and curious players to have a thorough understanding without cluttering the Forge/Modrinth descriptions. This guide will go through every aspect of the mod and give a clear understanding of the numbers and facts, not just _"The Iron Backpack holds more"_.
 
 ## Crafting
-So far there are 5 different backpacks, Leather, Iron, Gold, Netherite, and Decorated Pots. Iron and Gold Backpacks are only unique cosmetically, other than how they look they are the same backpack.
+There are 7 different backpacks: Leather, Iron, Gold, Netherite, Decorated Pots, Ender, and Winged. Iron and Gold Backpacks are only unique cosmetically, other than how they look they are the same backpack.
 
 <dl>
 <strong>Leather</strong>
@@ -28,6 +28,19 @@ So far there are 5 different backpacks, Leather, Iron, Gold, Netherite, and Deco
      Sherds used to craft pots are displayed on the players back<br>
      On Death, non-64-stacking items (Lava Buckets, Ender Pearls) delete after dropping 108+ stacks for performance reasons.<br>
 </dd>
+<strong>Ender Backpacks</strong>
+<dd>
+     Holds 4 stacks of items <br>
+     Trimmable <br>
+     Links inventory with all Ender Backpacks bound to a specific player <br>
+     Can be bound to <i>your</i> player by crafting or trimming the backpack <br>
+</dd>
+<strong>Winged Backpacks</strong>
+<dd>
+     Holds 4 stacks of items <br>
+     Dyable <br>
+     Enables elytra flight while equipped <br>
+</dd>
 </dl>
 
 ## Inventory Controls
@@ -50,8 +63,14 @@ Backpacks can only be destroyed by fire unless it is a netherite backpack, or th
 
 Leather backpacks can be **dyed** just like leather armor and can be washed in cauldrons. Metal backpacks can be used with **trims**. If another mod adds custom trims, a custom texture needs to be provided so let me know if any trims from other mods don't work by leaving an issue on github. Alternatively you could add them yourself by following the guide [[Adding Modded Trims|Configurations#adding-modded-trims]].
 
+## Picking Up Items
+
+While wearing a backpack picking up items work a little differently. Here are the steps it takes
+1. Fill any matching item stacks in the **Inventory**.
+2. If there are matching items in the **Backpack**, store the item in there.
+3. Find an empty slot in the **Inventory**.
+4. Find any room in the **Backpack**.
+
 ## The Elytra
 
-If your looking for a more robust implementation of the elytra, like support for modded elytra-like items, check out [Elytra Slot](https://modrinth.com/mod/elytra-slot/version/6uCj1VmZ)! If you're looking to return elytra's back to taking the chestplate slot, add it to `disables_back_slot`. Check out [[Item Lists|Configurations#item-lists]] on the Configurations page for a guide.
-
-I plan to tackle a more conclusive elytra implementation in soon to come updates, where you can add modded elytra-like items through config and a new winged backpack. Currently the code is not written to support any other items than the vanilla elytra and makes it rough to add anything on top of it for now.
+Elytra's can be worn in the Back Slot, if you have an Elytra equipped in the Chestplate Slot you cannot equip a backpack. If you're looking to return elytra's back to its original functionality or add modded elytra items to the Back Slot, Check out [[Item Lists|Configurations#item-lists]] on the Configurations page for a guide.
