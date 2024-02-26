@@ -9,7 +9,8 @@ data
     └── modify
         ├── blacklist_items
         ├── disable_chestplate
-        └── disables_back_slot
+        ├── disables_back_slot
+        └── elytra_items
 ```
 For an example, check [`data/beansbackpacks/modify`](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/data/beansbackpacks/modify). You'll find these three files, <br>
 
@@ -30,6 +31,11 @@ For an example, check [`data/beansbackpacks/modify`](https://github.com/BeansGal
     Any items written into this file will no longer be able to be stored in any backpack 
     inventory. This is useful to stop other mod's portable storage to be kept in backpack.
 </dd>
+<code>elytra_items</code>
+<dd> 
+    All items in this file will grant the player elytra flight and will be allowed to be worn in the backslot.
+    Also while any of these items are equipped, it disables the backslot and backpacks cannot be worn with them.
+</dd>
 </dl>
 
 >If an Item is listed in both `disable_chestplate` and `disables_back_slot`, it will be removed 
@@ -41,13 +47,17 @@ These 3 text files are only a written list of items. Simply add any items, modde
 minecraft:iron_chestplate, minecraft:golden_chestplate
 ```
 
-Using `!` in front of an item, such as `!minecraft:shulker_box`, removes that item from the list and overrides all other modifications. If you would like to allow shulker boxes to be carried in backpacks, add each variant of the boxes to the `blacklist_items` list.
+Using `!` in front of an item, such as `!minecraft:shulker_box`, removes that item from the list and overrides all other modifications. If you would like to allow shulker boxes to be carried in backpacks, add each variant of the boxes to the `blacklist_items` list, or `!minecraft:elytra` to return the elytra back to it's vanilla functionality.
 
 ## Adding Modded Trims
 
 If a mod's trim's are not yet supported and you would like to add them yourself, you can simply do so by creating a resource pack and adding the texture's .png to the file path `assets/beansbackpacks/textures/trims/`. 
 
 Note that the backpack model uses a custom texture for each trim that you will need to create. [This](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/entity.png) is a template texture used to get started. Also checkout the [existing trim textures](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/beansbackpacks/textures/trims) for reference. Trim textures use specific gray values to replace with the appropriate material's colors. This [`trim_palette`](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/trim_palette.png) file are the values the code references and the values you should use when creating your texture.
+
+## Adding Modded Elytra (WIP)
+
+Add the in-game item id to `elytra_items` to allow any item, modded or vanilla, to be equipped in the Back Slot and grant the player elytra flight.
 
 ## Translations
 
