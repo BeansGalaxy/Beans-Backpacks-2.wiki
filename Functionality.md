@@ -1,6 +1,6 @@
 This is a in-depth guide on **_every_** feature of Bean's Backpacks. I would like mod pack creators and curious players to have a thorough understanding without cluttering the Forge/Modrinth descriptions. This guide will go through every aspect of the mod and give a clear understanding of the numbers and facts, not just _"The Iron Backpack holds more"_.
 
-## Crafting
+## Kinds of Backpacks
 There are 7 different backpacks: Leather, Iron, Gold, Netherite, Decorated Pots, Ender, and Winged. Iron and Gold Backpacks are only unique cosmetically, other than how they look they are the same backpack.
 
 <dl>
