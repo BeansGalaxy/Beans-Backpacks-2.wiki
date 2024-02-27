@@ -74,3 +74,9 @@ While wearing a backpack picking up items work a little differently. Here are th
 ## The Elytra
 
 Elytra's can be worn in the Back Slot, if you have an Elytra equipped in the Chestplate Slot you cannot equip a backpack. If you're looking to return elytra's back to its original functionality or add modded elytra items to the Back Slot, Check out [[Item Lists|Configurations#item-lists]] on the Configurations page for a guide.
+
+## Ender Backpacks
+
+Ender Backpacks (EBs) let you transfer items anywhere over your world in a ***vwoomp***. First EBs are bound to a player either when they craft a new backpack, or trim/retrim an existing one, so that means you give your friend the extra EB you've crafted and your back inventories will be tied together. Alternatively placing the Backpacks remembers what player it was bound to, so setting one on top of a hopper and going caving with another is a good way to transport items back to your base.
+
+These Backpacks are also trimmable. Trimming a backpack binds it to yourself and also updates all your other Ender Backpacks
