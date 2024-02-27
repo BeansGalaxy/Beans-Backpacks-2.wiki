@@ -2,7 +2,7 @@ All of the mod's configuration is handled by vanilla data packs. If you need hel
 
 ## Item Lists
 
-Once you have your data pack created add the folders so the structure looks like this.
+Once you have your data pack created, add the folders so the structure looks like this.
 ```
 data
 └── beansbackpacks
@@ -12,7 +12,7 @@ data
         ├── disables_back_slot
         └── elytra_items
 ```
-For an example, check [`data/beansbackpacks/modify`](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/data/beansbackpacks/modify). You'll find these three files, <br>
+For an example, check [`data/beansbackpacks/modify`](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/data/beansbackpacks/modify). You'll find these four files, <br>
 
 <dl>
 <code>disable_chestplate</code>
