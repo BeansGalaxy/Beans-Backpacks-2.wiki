@@ -24,7 +24,7 @@ The commands in this mod can all be accessed with `/beansmod` followed by the ti
 </dd>
 <code>clear_player</code>
 <dd> 
-    Removes all Ender Data relevant to your player, or specified players when using its subcommand `targets` and specifying an online player
+    Removes all Ender Data relevant to your player, or specified players when using its subcommand <code>targets</code> and specifying an online player
 </dd>
 <code>clear_all</code>
 <dd> 
