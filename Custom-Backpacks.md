@@ -2,18 +2,21 @@ Adding unique backpacks to the game is handled by vanilla data and resource pack
 think of the resource pack as handling the client or everything we see, and the data pack 
 handling the server or the logic.
 
-If you need help getting started creating a data pack, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack). Once you have your data pack created create a .json file under [`data/beansbackpacks/recipes`](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/data/beansbackpacks/recipes). This file will 
+If you need help getting started creating a data pack, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack). Once you have your data pack created create a .json file under [`data/[anything]/recipes`](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/data/beansbackpacks/recipes). This file will 
 describe the all the backpack's unique data. The name is not important, but should be easily recognizable. For this example, we will add copper backpacks to the game.
 ```
 data
-└── beansbackpacks
-    └── recipes
-        └── copper_backpack.json
+└── [anything]
+    ├── recipes
+    |   └── copper_backpack.json
+    └── advancements
+        └── recipes
+            └── copper_backpack.json
 ```
 
 <h2> Defining Your Data</h2>
 
-Inside the file you first need to specify the `"type"`. This determines
+Inside the first file (not under advancements) you first need to specify the `"type"`. This determines
 where you'll be crafting this backpack and can either be
 `beansbackpacks:crafting` or `beansbackpacks:smithing`.
 
@@ -76,6 +79,83 @@ Now your .json file should look something like this.
   "max_stacks": 9
 }
 ```
+
+## Giving Players Recipes
+
+Recipe's will still work whether you follow this step or not, but recipe's will not appear in the vanilla recipe book without rewarding the recipe to the player. In the file you made under `data/advancements/recipes/` you will need to create silent advancement that rewards the player with your recipe. Use misode's [Advancement Generator](https://misode.github.io/advancement/?version=1.20.2&preset=recipes/combat/iron_chestplate) to help create it. Some things to note:
+- `"parent":` should always be `"minecraft:recipes/root"`
+- The recipe rewarded is named according to the folder directly below `data` that the recipe you are rewarding exists in. If your top folder is `fortnite` and your recipe is named `v_bucks.json` it should look like `"fortnite:v_bucks"`
+
+
+<details> 
+  <summary>Here is an example of the file that rewards the player with my iron backpack recipe </summary>
+   <pre>
+  <code>{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_backpack": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "beansbackpacks:metal_backpack"
+            ]
+          }
+        ]
+      }
+    },
+    "has_iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:iron_ingot"
+            ]
+          }
+        ]
+      }
+    },
+    "has_membrane": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:phantom_membrane"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "beansbackpacks:iron_backpack"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_backpack",
+      "has_the_recipe",
+      "has_iron",
+      "has_membrane"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "beansbackpacks:iron_backpack"
+    ]
+  },
+  "sends_telemetry_event": false
+}
+  </code>
+</pre>
+</details>
+
+For more information read [Advancement/JSON format](https://minecraft.wiki/w/Advancement/JSON_format).
 
 ## Making Backpacks Translatable
 
