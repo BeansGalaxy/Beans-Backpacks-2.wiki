@@ -5,7 +5,7 @@ All of the mod's configuration is handled by vanilla data packs. You can start b
 Once you have your data pack created, add the folders so the structure looks like this.
 ```
 data
-└── [name this file anything but 'beansbackpacks']
+└── [name this folder anything but 'beansbackpacks']
     └── modify
         ├── blacklist_items
         ├── disable_chestplate
