@@ -39,7 +39,7 @@ For an example, check [`data/beansbackpacks/modify`](https://github.com/BeansGal
 </dd>
 </dl>
 
->Note that if an Item is listed in both `disable_chestplate` and `disables_back_slot`, it will be removed 
+>Note if an Item is listed in both `disable_chestplate` and `disables_back_slot`, it will be removed 
 from `disable_chestplate`.
 
 These 3 text files are only a written list of items. Simply add any items, modded or vanilla, by their in-game item id. For example if I wanted Iron and Golden Chestplates to not be stored in the backpack I would write in `blacklist_items`
