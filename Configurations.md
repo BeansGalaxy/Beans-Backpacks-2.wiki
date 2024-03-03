@@ -10,7 +10,8 @@ data
         ├── blacklist_items
         ├── disable_chestplate
         ├── disables_back_slot
-        └── elytra_items
+        ├── elytra_items
+        └── remove_backpack_keys
 ```
 For an example, check [`data/beansbackpacks/modify`](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/data/beansbackpacks/modify). You'll find these four files, <br>
 
@@ -48,6 +49,19 @@ minecraft:iron_chestplate, minecraft:golden_chestplate
 ```
 
 Using `!` in front of an item, such as `!minecraft:shulker_box`, removes that item from the list and overrides all other modifications. If you would like to allow shulker boxes to be carried in backpacks, add each variant of the boxes to the `blacklist_items` list, or `!minecraft:elytra` to return the elytra back to it's vanilla functionality.
+
+## Additional Lists
+
+<dl>
+<code>remove_backpack_keys</code>
+<dd> 
+    This file works differently than all the other ones. Remove any backpacks by adding their `key` into this folder. This only removes their functionality and recipe, it will not remove any from your world. Here's an example of all the key's in the game now, it should be obvious which key relates to which backpack.
+</dd>
+</dl>
+
+```
+leather, gold, iron, netherite, winged, ender
+```
 
 ## Adding Modded Trims
 
