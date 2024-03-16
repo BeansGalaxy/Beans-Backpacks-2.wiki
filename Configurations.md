@@ -65,9 +65,14 @@ leather, gold, iron, netherite, winged, ender
 
 ## Adding Modded Trims
 
-If a mod's trim's are not yet supported and you would like to add them yourself, you can simply do so by creating a resource pack and adding the texture's .png to the file path `assets/beansbackpacks/textures/trims/`. 
+If a mod's trim's are not yet supported and you would like to add them yourself, you can simply do so by...
 
-Note that the backpack model uses a custom texture for each trim that you will need to create. [This](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/entity.png) is a template texture used to get started. Also checkout the [existing trim textures](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/beansbackpacks/textures/trims) for reference. Trim textures use specific gray values to replace with the appropriate material's colors. This [`trim_palette`](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/trim_palette.png) file are the values the code references and the values you should use when creating your texture.
+1. find the mod's **namespace**. It is typically the first part of their item ids, before the `:`. For example a dirt block's id is `minecraft:dirt` so vanilla's **namespace** is `minecraft`. If you can access their textures, it is typically the name of their folder in assets.
+2. With that **namespace** create a typical resource pack so that the path of the folders look like `assets/[namespace]/textures/trims/backpacks`. Inside the `backpacks` folder is where you'll put your trims textures.
+3. The textures for the trims use a gray palette that later gets swapped out with the trim's material. When creating your texture only use values from [this color palette ](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/trim_palette.png). You can also look at my [backpack textures for vanilla trims](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/minecraft/textures/trims/backpacks) for an example.
+4. Use the [template backpack texture](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/entity.png) as a guide for texturing. 
+5. Save your new texture file as the name used for the original trim you are trying to imitate.
+6. Now your trim should be in-game
 
 ## Adding Modded Elytra (WIP)
 
