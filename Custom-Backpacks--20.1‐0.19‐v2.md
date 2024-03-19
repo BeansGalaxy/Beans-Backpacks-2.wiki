@@ -3,7 +3,7 @@ Creating Backpacks is done through data-packs. We will have to create the recipe
 If you need help creating a data pack, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack) or follow along with [Copper Backpack Data](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1%2BFluidStorage/assets/resources). A Copper Backpack for crafting and a Netherite Backpack for smithing is what we will re-create though this tutorial.
  
 ## Defining Your Data & Recipe
-Backpack recipe's are similar to vanilla with a few key differences. Create a .json file with the path `data/beansbackpacks/recipes/backpacks`. This can be named with characters `a-z`, `0-9`, `_`, all lowercase, no spaces, and should be recognizable since we need it later. The mod will only register new backpacks inside the `recipes/backpacks` folder, so if there are multiple recipes placing the extra recipes outside of `backpacks` but still in `recipes` will not register new `traits` for the `backpack_id`.
+Backpack recipe's are similar to vanilla with a few key differences. Create a .json file with the path `data/beansbackpacks/recipes/backpacks`. This can be named with characters `a-z`, `0-9`, `_`, all lowercase, no spaces, and should be recognizable since we need it later. The mod will only register new backpacks inside the `recipes/backpacks` folder, so if there are multiple recipes placing the extra recipes outside of `backpacks` but still in `recipes` will not register new traits for the `backpack_id`.
 
 Firstly, the recipe `type` can be either `beansbackpacks:crafting` or `beansbackpacks:smithing` to determine whether this backpack is created in the crafting or smithing table. a vanilla minecraft `type` cannot be used since we cannot add nbt data to our result normally. The recipe's pattern is written the same as vanilla, you can use [TheDestruc7i0n's Crafting Generator](https://crafting.thedestruc7i0n.ca/#google_vignette) to create the vanilla crafting/smithing recipe and copy `pattern` & `key` for crafting or `template`, `base`, & `addition` for smithing. 
 > Note for smithing, the NBT of the `base` gets copied to the new backpack.
@@ -54,8 +54,7 @@ Firstly, the recipe `type` can be either `beansbackpacks:crafting` or `beansback
 
 This is where we deviate from the vanilla recipes. Define the `backpack_id`. This is the identifier used to collect a backpack's traits and textures. The `backpack_id` should be `a-z`, `0-9`, `_`, all lowercase, no spaces. It should also be unique, yet defines the backpack in question. For example, the backpack id `copper` describes the material it's crafted with and if copper is used in another pack, your recipe will still create a copper backpack.
 
-<pre>
-<code class="language-json">"backpack_id": "copper"</code></pre>
+<pre><code class="language-json">"backpack_id": "copper"</code></pre>
 
 Then we'll describe the backpack's traits. So far there are 4 traits you can specify, if you do not include a value it will assume the Traits of an Iron Backpack (Default Value).
 | Trait             | Definition                                            | Default Value     |
@@ -129,7 +128,7 @@ That's it! your data and recipe is completed and your backpack in now in the gam
 Recipe's do not appear in the vanilla Crafting Book by default, they must be rewarded to the player through advancements. These advancements do not appear in any menus and do not have any notifications through sounds or popups. Use misode's [Advancement Generator](https://misode.github.io/advancement/?version=1.20.2&preset=recipes/combat/iron_chestplate). The preset `recipes/combat/iron_chestplate` is a good place to start. That gives the player the recipe for an Iron Chestplate once a player picks up an Iron Ingot or Crafts an Iron Chestplate. It specifies the Iron Chestplate recipe with `"rewards": {"recipes": ["minecraft:iron_chestplate"] }`. We can specify our own by replacing `minecraft:iron_chestplate` with `beansbackpacks:backpacks/` followed by the the name of the file we called our recipe.
 
 <details>
-  <summary>In the case of a Copper Backpack, we would write:</summary>
+  <summary>Click to see the Copper Backpack recipe be rewarded by collecting a copper ingot, phantom membrane, any metal backpack, or by crafting the Copper Backpack.</summary>
   <pre>
 <code class="language-json">{
   "parent": "minecraft:recipes/root",
