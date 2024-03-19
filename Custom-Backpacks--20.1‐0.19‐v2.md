@@ -129,7 +129,7 @@ That's it! your data and recipe is completed and your backpack in now in the gam
 </table>
 
 <details>
-  <summary>If your backpack has multiple recipes, place any additional outside of <code>recipes/backpacks</code> and inside of <code>recipes</code> to avoid registering a backpack's traits twice. If the recipe is outside of <code>backpacks</code> then traits from that file will not be registered and aren't needed to be written twice. Click this block of text for an example of a second Copper Backpack recipe.</summary>
+  <summary><strong>If your backpack has multiple recipes</strong>, place any additional outside of <code>recipes/backpacks</code> and inside of <code>recipes</code> to avoid registering a backpack's traits twice. If the recipe is outside of <code>backpacks</code> then traits from that file will not be registered and aren't needed to be written twice. Click this block of text for an example of a second Copper Backpack recipe.</summary>
 
 ```json
 {
