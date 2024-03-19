@@ -2,7 +2,7 @@ Creating Backpacks is done through data-packs. We will have to create the recipe
 
 If you need help creating a data pack, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack) or follow along with [Copper Backpack Data](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1%2BFluidStorage/assets/resources). A Copper Backpack for crafting and a Netherite Backpack for smithing is what we will re-create though this tutorial. 
 
-If you are creating a backpack for a mod you should use that mod's file path for the data & resource packs. For example if I was adding mods for the aether, I would create my data pack folders with the path `data/aether/recipes` and resource pack folders with the path `assets/aether/textures`. Also I would change references to other files (not crafting types or items) would look like `aether:copper_backpack`. If you are unsure about this you may use `beansbackpacks`
+> If you are creating a backpack for a mod you should use that mod's file path for the data & resource packs. For example if I was adding mods for the aether, I would create my data pack folders with the path `data/aether/recipes` and resource pack folders with the path `assets/aether/textures`. Also I would change references to other files (not crafting types or items) would look like `aether:backpacks/copper_backpack`. If you are unsure about this you may use `beansbackpacks`
  
 ## Defining Your Data & Recipe
 Backpack recipe's are similar to vanilla with a few key differences. Create a .json file with the path `data/beansbackpacks/recipes/backpacks`. This can be named with characters `a-z`, `0-9`, `_`, all lowercase, no spaces, and should be recognizable since we need it later. The mod will only register new backpacks inside the `recipes/backpacks` folder, so if there are multiple recipes placing the extra recipes outside of `backpacks` but still in `recipes` will not register new traits for the `backpack_id`.
@@ -53,9 +53,9 @@ Firstly, the recipe `type` can be either `beansbackpacks:crafting` or `beansback
 </td></tr></tbody></table>
 
 This is where we deviate from the vanilla recipes. Define the `backpack_id`. This is the identifier used to collect a backpack's traits and textures. The `backpack_id` should be `a-z`, `0-9`, `_`, all lowercase, no spaces. It should also be unique, yet defines the backpack in question. For example, the backpack id `copper` describes the material it's crafted with and if copper is used in another pack, your recipe will still create a copper backpack.
-
-<pre><code class="language-json">"backpack_id": "copper"</code></pre>
-
+```json
+"backpack_id": "copper"
+```
 Then we'll describe the backpack's traits. So far there are 4 traits you can specify, if you do not include a value it will assume the Traits of an Iron Backpack (Default Value).
 | Trait             | Definition                                            | Default Value     |
 |-------------------|-------------------------------------------------------|-------------------|
@@ -127,6 +127,31 @@ That's it! your data and recipe is completed and your backpack in now in the gam
   </tr>
 </tbody>
 </table>
+
+<details>
+  <summary>If your backpack has multiple recipes, place any additional outside of <code>recipes/backpacks</code> and inside of <code>recipes</code> to avoid registering a backpack's traits twice. If the recipe is outside of <code>backpacks</code> then traits from that file will not be registered and aren't needed to be written twice. Click this block of text for an example of a second Copper Backpack recipe.</summary>
+
+```json
+{
+  "type": "beansbackpacks:crafting",
+  "backpack_id": "copper",
+  "pattern": [
+      "B",
+      "i",
+      "B"
+  ],
+  "key": {
+      "B": {
+          "item": "minecraft:phantom_membrane"
+      },
+      "i": {
+          "item": "minecraft:copper_block"
+      }
+   }
+}
+```
+
+</details>
 
 ## Giving Players Recipes
 
@@ -259,4 +284,4 @@ The `fallback_name` provided above is incase there is no translation provided. I
   "tooltip.beansbackpacks.name.copper": "Copper Backpack"
 }
 ```
-To find your country translation, look it up on the Minecraft's Wiki [Language](https://minecraft.wiki/w/Language) page.
+To find your country's translation, look it up on the Minecraft's Wiki [Language](https://minecraft.wiki/w/Language) page.
