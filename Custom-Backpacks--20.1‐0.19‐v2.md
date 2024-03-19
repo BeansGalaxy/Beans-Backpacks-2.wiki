@@ -229,12 +229,12 @@ This is the file structure for a Copper Backpack. As you can see, under `models/
 <strong>Item Texture</strong>
 <dd> 
     According to <code>copper.json</code>, this file should be named <code>copper_backpack.png</code>. If you're familiar with resource packs there's nothing special here. 
-<br> You can use this template texture as somewhere to start.
+<br> You can use this <a href="https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1%2BFluidStorage/assets/resources/textures/item.png">template item texture</a> as somewhere to start.
 </dd>
 <strong>Entity Texture</strong>
 <dd> 
     Must be named the <code>backpack_id</code> of your backpack and placed in <code>textures/entity/backpack/</code>
-<br> You can use this template texture as somewhere to start.
+<br> You can use this <a href="https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1%2BFluidStorage/assets/resources/textures/entity.png">template entity texture</a> as somewhere to start.
 </dd>
 </dl>
 
