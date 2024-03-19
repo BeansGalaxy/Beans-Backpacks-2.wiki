@@ -8,17 +8,17 @@ Backpack recipe's are similar to vanilla with a few key differences. Create a .j
 Firstly, the recipe `type` can be either `beansbackpacks:crafting` or `beansbackpacks:smithing` to determine whether this backpack is created in the crafting or smithing table. a vanilla minecraft `type` cannot be used since we cannot add nbt data to our result normally. The recipe's pattern is written the same as vanilla, you can use [TheDestruc7i0n's Crafting Generator](https://crafting.thedestruc7i0n.ca/#google_vignette) to create the vanilla crafting/smithing recipe and copy `pattern` & `key` for crafting or `template`, `base`, & `addition` for smithing. 
 > Note for smithing, the NBT of the `base` gets copied to the new backpack.
 
-<table class="tg">
+<table>
 <thead>
   <tr>
     <th class="tg-0lax">crafting (Copper Backpack)</th>
     <th class="tg-0lax">smithing (Netherite Backpack)</th>
   </tr>
 </thead>
-<tbody>
-  <tr>
-    <td class="tg-0lax"><pre>
-<code class="language-json">"type": "beansbackpacks:crafting",
+<tbody><tr><td>
+
+```json
+"type": "beansbackpacks:crafting",
 "pattern": [
   "iBi",
   "i i",
@@ -31,9 +31,12 @@ Firstly, the recipe `type` can be either `beansbackpacks:crafting` or `beansback
   "P": {
     "item": "minecraft:phantom_membrane"
   }
-}</code></pre></td>
-<td class="tg-0lax"><pre>
-<code class="language-json">"type": "beansbackpacks:smithing",
+}
+```
+
+</td><td>
+
+```json "type": "beansbackpacks:smithing",
 "template": {
   "item": "minecraft:netherite_upgrade_smithing_template"
 },
@@ -42,15 +45,10 @@ Firstly, the recipe `type` can be either `beansbackpacks:crafting` or `beansback
 },
 "addition": {
   "item": "minecraft:netherite_ingot"
-}</code>
-</pre>
+}
+```
 <br>
-<br>
-<br>
-</td>
-  </tr>
-</tbody>
-</table>
+</td></tr></tbody></table>
 
 This is where we deviate from the vanilla recipes. Define the `backpack_id`. This is the identifier used to collect a backpack's traits and textures. The `backpack_id` should be `a-z`, `0-9`, `_`, all lowercase, no spaces. It should also be unique, yet defines the backpack in question. For example, the backpack id `copper` describes the material it's crafted with and if copper is used in another pack, your recipe will still create a copper backpack.
 
@@ -66,7 +64,7 @@ Then we'll describe the backpack's traits. So far there are 4 traits you can spe
 
 That's it! your data and recipe is completed and your backpack in now in the game (in a completely un usable state). Below is what your recipe's could look like once you're done. Keep reading to finish adding your backpack.
 
-<table class="tg">
+<table>
 <thead>
   <tr>
     <th class="tg-0lax">crafting (Copper Backpack)</th>
@@ -74,9 +72,10 @@ That's it! your data and recipe is completed and your backpack in now in the gam
   </tr>
 </thead>
 <tbody>
-  <tr>
-    <td class="tg-0lax"><pre>
-<code class="language-json">{
+  <tr><td>
+
+```json
+{
   "type": "beansbackpacks:crafting",
   "backpack_id": "copper",
   "pattern": [
@@ -95,9 +94,13 @@ That's it! your data and recipe is completed and your backpack in now in the gam
   "traits": {
     "fallback_name": "Copper Backpack"
   }
-}</code></pre></td>
-<td class="tg-0lax"><pre>
-<code class="language-json">{
+}
+```
+
+</td><td>
+
+```json
+{
   "type": "beansbackpacks:smithing",
   "backpack_id": "netherite",
   "template": {
@@ -115,8 +118,8 @@ That's it! your data and recipe is completed and your backpack in now in the gam
     "fallback_name": "Netherite Backpack",
     "button_material": "netherite"
   }
-}</code>
-</pre>
+```
+
 <br>
 </td>
   </tr>
@@ -129,8 +132,9 @@ Recipe's do not appear in the vanilla Crafting Book by default, they must be rew
 
 <details>
   <summary>Click to see the Copper Backpack recipe be rewarded by collecting a copper ingot, phantom membrane, any metal backpack, or by crafting the Copper Backpack.</summary>
-  <pre>
-<code class="language-json">{
+
+```json
+{
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_backpack": {
@@ -190,27 +194,28 @@ Recipe's do not appear in the vanilla Crafting Book by default, they must be rew
     ]
   },
   "sends_telemetry_event": false
-}</code>
-</pre>
+}
+```
+
 </details>
 
 ## Setting Up Your Resources
 
 The data-pack is now finished. To texture your backpack you will need to create a resource pack including the: item's model, item's texture, the entity's texture, and later the translation for the backpack. Let's setup your file structure so you have somewhere to put all this.
 
-```
+```javascript
 assets
 └── beansbackpacks
     ├── lang
-    |   └── en_us.json
+    │   └── en_us.json
     ├── models
-    |   └── item
-    |       └── backpack
-    |           └── copper.json
+    │   └── item
+    │       └── backpack
+    │           └── copper.json
     └── textures
         ├── entity
-        |   └── backpack
-        |       └── copper.png
+        │   └── backpack
+        │       └── copper.png
         └── item
             └── copper_backpack.png
 ```
@@ -220,12 +225,18 @@ This is the file structure for a Copper Backpack. As you can see, under `models/
 <dl>
 <strong>Item Model</strong>
 <dd>
-    The Item Model is written just like vanilla. It must be named the same as it's <code>backpack_id</code> and must be placed under <code>models/item/backpack/</code> or the mod will not be able to find the model. Here is an example of the code inside copper.json <pre><code class="language-json">{
+    The Item Model is written just like vanilla. It must be named the same as it's <code>backpack_id</code> and must be placed under <code>models/item/backpack/</code> or the mod will not be able to find the model. Here is an example of the code inside copper.json 
+
+```json
+{
   "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "beansbackpacks:item/copper_backpack"
   }
-}</code></pre></dd>
+}
+```
+
+</dd>
 <strong>Item Texture</strong>
 <dd> 
     According to <code>copper.json</code>, this file should be named <code>copper_backpack.png</code>. If you're familiar with resource packs there's nothing special here. 
@@ -241,8 +252,9 @@ This is the file structure for a Copper Backpack. As you can see, under `models/
 ## Making Backpacks Translatable
 
 The `fallback_name` provided above is incase there is no translation provided. In the case that you want to add your own, in the lang file of the given language create the translation `tooltip.beansbackpacks.name.` + the `backpack_id`  of the backpack. For example, If I would want to add a translation for a copper backpack in United States English (`en_us.json`) I would write...
-```
+```json
 {
   "tooltip.beansbackpacks.name.copper": "Copper Backpack"
 }
 ```
+To find your country translation, look it up on the Minecraft's Wiki [Language](https://minecraft.wiki/w/Language) page.
