@@ -1,4 +1,7 @@
 The commands in this mod can all be accessed with `/beansmod` followed by the titles below
+## `give`
+takes a player target *(`@a`, `@p`, player name, ect.)* followed by a registered `backpack_id`. For example, to give all players netherite backpacks the command would look like: `/beansmod give @a netherite`. For gold: `/beansmod give @a gold`
+
 ## `config`
 
 <dl>
