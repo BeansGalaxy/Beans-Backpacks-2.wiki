@@ -67,12 +67,19 @@ leather, gold, iron, netherite, winged, ender
 
 If a mod's trim's are not yet supported and you would like to add them yourself, you can simply do so by...
 
-1. find the mod's **namespace**. It is typically the first part of their item ids, before the `:`. For example a dirt block's id is `minecraft:dirt` so vanilla's **namespace** is `minecraft`. If you can access their textures, it is typically the name of their folder in assets.
-2. With that **namespace** create a typical resource pack so that the path of the folders look like `assets/[namespace]/textures/trims/backpacks`. Inside the `backpacks` folder is where you'll put your trims textures.
-3. The textures for the trims use a gray palette that later gets swapped out with the trim's material. When creating your texture only use values from [this color palette ](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/trim_palette.png). You can also look at my [backpack textures for vanilla trims](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/minecraft/textures/trims/backpacks) for an example.
-4. Use the [template backpack texture](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/entity.png) as a guide for texturing. 
-5. Save your new texture file as the name used for the original trim you are trying to imitate.
-6. Now your trim should be in-game
+**Find The Mods Textures** <br>
+You can access any mod's textures by opening the mod's .jar file using winrar or 7zip or from their github typically under `src/main/resources`. From there the trim's textures are typically stored under `assets/[namespace]/textures/trims/models/armor`. 
+
+**Creating Your Resource Pack** <br>
+Copy the file path `assets/[namespace]/textures/trims` from your mod. It is important that the file `[namespace]` has the same name from the mod we are creating textures for. Inside of `/trims` create the folder `backpacks`. This is where we will add our backpack textures
+
+**Creating your Textures** <br>
+The textures for the trims use a gray palette that later gets swapped out with the trim's material. When creating your texture only use values from [this color palette ](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/trim_palette.png). You can also look at my [backpack textures for vanilla trims](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/minecraft/textures/trims/backpacks) for an example. You also can use the [template backpack texture](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/entity.png) as a guide for texturing. 
+
+**Naming your texture** <br>
+Name the backpack texture the same as the trim's texture you're referencing. For example, Alex's Caves' Polarity trim texture & path is [`assets/alexscaves/textures/trims/models/armor/polarity.png`](https://github.com/AlexModGuy/AlexsCaves/tree/main/src/main/resources/assets/alexscaves/textures/trims/models/armor) so the backpack texture & path should be [`assets/alexscaves/textures/trims/backpacks/polarity.png`](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/alexscaves/textures/trims/backpacks).
+
+Now reload your resource pack and your trim should be in game!
 
 ## Adding Modded Elytra (WIP)
 
