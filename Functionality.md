@@ -1,7 +1,9 @@
 This is a in-depth guide on **_every_** feature of Bean's Backpacks. I would like mod pack creators and curious players to have a thorough understanding without cluttering the Forge/Modrinth descriptions. This guide will go through every aspect of the mod and give a clear understanding of the numbers and facts, not just _"The Iron Backpack holds more"_.
 
+> All this information covers the most up-to-date version. 1.20.2 is outdated and a few details on this page might not be true in that version.
+
 ## Kinds of Backpacks
-There are 7 different backpacks: Leather, Iron, Gold, Netherite, Decorated Pots, Ender, and Winged. Iron and Gold Backpacks are only unique cosmetically, other than how they look they are the same backpack.
+There are 8 different backpacks: Leather, Iron, Gold, Netherite, Decorated Pots, Cauldrons, Ender, and Winged. Iron and Gold Backpacks are only unique cosmetically. Other than how they look, they are the same backpack.
 
 <dl>
 <strong>Leather</strong>
@@ -22,11 +24,18 @@ There are 7 different backpacks: Leather, Iron, Gold, Netherite, Decorated Pots,
 </dd>
 <strong>Decorated Pots</strong>
 <dd>
-     Holds an unlimited amount of items <br>
+     Holds 128 stacks <br>
      Can only store 1 type of item <br>
      Pot cannot be taken off while items are inside<br>
      Sherds used to craft pots are displayed on the players back<br>
-     On Death, non-64-stacking items (Lava Buckets, Ender Pearls) delete after dropping 108+ stacks for performance reasons.<br>
+     On Death, pots drop as an item that cannot be picked up unless the Back Slot is empty<br>
+</dd>
+<strong>Cauldrons</strong>
+<dd>
+     Holds 24 buckets <br>
+     Also can pickup Honey & Powdered Snow <br>
+     Cauldrons cannot be taken off while holding fluid<br>
+     On Death, cauldrons drop as an item that cannot be picked up unless the Back Slot is empty<br>
 </dd>
 <strong>Ender Backpacks</strong>
 <dd>
