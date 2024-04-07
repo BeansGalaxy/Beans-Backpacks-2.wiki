@@ -1,3 +1,40 @@
+# Mod Loader Config
+When using Fabric, Cloth Config **&** Mod Menu must be installed for config to be loaded.
+
+## Modify The Size of Backpacks
+| Forge <br> *config/beansbackpacks-common.toml*| Fabric <br>*config/beansbackpacks.json5*| Limits|
+| -------- | ------- |-|
+| **Configure Backpack Sizes**| **maximumStacks**| (name of the group) |
+| Leather Backpack Maximum Stacks| leather| Range of 1 - 32|
+| Ender Backpack Maximum Stacks| ender| Range of 1 - 8|
+| Winged Backpack Maximum Stacks| winged| Range of 1 - 32|
+| Iron & Undefined Metal Backpacks Maximum Stacks| metal| Range of 1 - 32|
+| Equipped Decorated Pots Maximum Stacks| pot| Range of 1 - 128|
+| Equipped Cauldrons Maximum Buckets| cauldron| Range of 1 - 128|
+
+For now Gold Backpacks inherit the size of Iron Backpacks and Netherite Backpacks are set at 11. This is due to the way their traits are loaded into the game.
+
+## Modify Client-Sided Features
+| Forge <br> *config/beansbackpacks-client.toml*| Fabric <br>*config/beansbackpacks.json5*| Description|
+| -------- | ------- |-|
+| **Beans Backpacks Config** | **clientConfig** | (name of the group) |
+| Inventory Help Menu visibility | menuVisibility | DISABLE: always hides the menu. <br> HIDE_ABLE (default): Includes a button that will hide the menu until a new tab is discovered. <br> SHOWN: menu is always available in the inventory. |
+| Hidden Menu Tabs | hiddenHelpTabs | For internal use. Lists the unlocked tabs the last time the player pressed the hide menu button. |
+| Instantly place backpack on hotkey press | instantPlace | If true, an equipped backpack will be placed without a right click |
+
+
+## Modify the Value Each Gamerule Defaults to
+
+| Forge <br> *config/beansbackpacks-client.toml*| Fabric <br>*config/beansbackpacks.json5*| Description|
+| -------- | ------- |-|
+| **Configure Gamerule Defaults** | **gamerules** | (name of the group) |
+
+Each setting is named according to their command's name in both configs. For a detailed list on each command and what they do checkout [Commands#gamerule](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Commands#gamerule) Be aware that changing these values in the config only sets their default when a world is created and each value may still be changed by the player running the `/beansmod gamerule` command on a per world basis.
+
+
+
+# Data Configurations
+
 All of the mod's configuration is handled by vanilla data packs. You can start by using the [Modify Data Template](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/assets/resources/Modify%20Data%20Template). If you're curious about more on data packs, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack). 
 
 ## Item Lists
