@@ -35,7 +35,7 @@ Each setting is named according to their command's name in both configs. For a d
 
 # Data Configurations
 
-All of the mod's configuration is handled by vanilla data packs. You can start by using the [Modify Data Template](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/assets/resources/Modify%20Data%20Template). If you're curious about more on data packs, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack). 
+All of the mod's configuration is handled by vanilla data packs. You can start by using the [Modify Data Template.zip](https://github.com/BeansGalaxy/Beans-Backpacks-2/files/14963880/Modify.Data.Template.zip). If you're curious about more on data packs, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack). 
 
 ## Item Lists
 
