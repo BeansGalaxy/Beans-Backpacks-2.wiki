@@ -6,7 +6,7 @@
 <a href="Functionality#picking-up-items">Picking Up Items</a> <br>
 <a href="Functionality#the-elytra">The Elytra</a> <br>
 <a href="Functionality#ender-backpacks">Ender Backpacks</a>
-</h3></details><hr>
+</h3><hr></details>
 
 <h3><details><summary><a href="Commands">Commands</a></summary>
 <a href="Commands#give">give</a> <br>
