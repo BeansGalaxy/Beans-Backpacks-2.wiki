@@ -2,5 +2,5 @@
 ## [Commands](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Commands)
 ## [Configurations](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Configurations)
 ## [Adding Modded Trims](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Adding-Modded-Trims)
-## [Custom Backpacks](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Custom-Backpacks--20.1%E2%80%900.19%E2%80%90v2)
+## [Custom Backpacks](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Custom-Backpacks)
 ## [Frequently Asked](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Frequently-Asked)
