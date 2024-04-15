@@ -1,10 +1,3 @@
-## [[Functionality|Functionality]]
-## [[Commands|Commands]]
-## [[Configurations|Configurations]]
-## [[Adding Modded Trims|Adding-Modded-Trims]]
-## [[Custom Backpacks|Custom-Backpacks]]
-## [[Frequently Asked|Frequently-Asked]]
-
 <h1><details><summary><a href="Functionality">Functionality</a></summary>
 <a href="Functionality#kinds-of-backpacks">Kinds Of Backpacks</a> <br>
 <a href="Functionality#inventory-controls">Inventory Controls</a> <br>
@@ -20,3 +13,17 @@
 <a href="Commands#enderdata">enderdata</a> <br>
 <a href="Commands#gamerule">gamerule</a>
 </h1></details>
+
+<h1><details><summary><a href="Commands">Commands</a></summary>
+<a href="Adding-Modded-Trims##templates">Templates</a> <br>
+<a href="Adding-Modded-Trims#materials">Materials</a>
+</h1></details>
+
+<h1><details><summary><a href="Commands">Commands</a></summary>
+<a href="Commands#give">give</a> <br>
+<a href="Commands#enderdata">enderdata</a> <br>
+<a href="Commands#gamerule">gamerule</a>
+</h1></details>
+
+# [[Custom Backpacks|Custom-Backpacks]]
+# [[Frequently Asked|Frequently-Asked]]
