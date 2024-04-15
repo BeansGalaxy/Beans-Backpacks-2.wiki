@@ -1,2 +1,5 @@
 ## [Functionality](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Functionality)
-## [Commands](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Commands)<br><br>[Configurations](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Configurations)<br><br>[Custom Backpacks](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Custom-Backpacks--20.1%E2%80%900.19%E2%80%90v2)<br>[Frequently Asked](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Frequently-Asked)
+## [Commands](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Commands)
+## [Configurations](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Configurations)
+## [Custom Backpacks](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Custom-Backpacks--20.1%E2%80%900.19%E2%80%90v2)
+## [Frequently Asked](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Frequently-Asked)
