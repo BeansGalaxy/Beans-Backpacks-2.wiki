@@ -3,7 +3,7 @@
 <br>
 
 ### My mod adds Custom Trims, but they don't work with your backpacks!
-  - I will be adding custom trims to as many mods as I can, in the meantime if a mod is not yet supported you can add them yourself, simply by adding the textures to `assets/beansbackpacks/textures/trims/`. Checkout [[Adding Modded Trims|Configurations#adding-modded-trims]] for more details. 
+  - I will be adding custom trims to as many mods as I can, in the meantime if a mod is not yet supported you can add them yourself, simply by adding the textures to `assets/beansbackpacks/textures/trims/`. Checkout [Adding Modded Trims](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Adding-Modded-Trims) for more details. 
 <br>
 
 ### Is there an option to wear Elytra on the chestplate?
