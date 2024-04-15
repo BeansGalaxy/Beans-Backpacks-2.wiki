@@ -100,24 +100,6 @@ Using `!` in front of an item, such as `!minecraft:shulker_box`, removes that it
 leather, gold, iron, netherite, winged, ender
 ```
 
-## Adding Modded Trims
-
-If a mod's trim's are not yet supported and you would like to add them yourself, you can simply do so by...
-
-**Find The Mods Textures** <br>
-You can access any mod's textures by opening the mod's .jar file using winrar or 7zip or from their github typically under `src/main/resources`. From there the trim's textures are typically stored under `assets/[namespace]/textures/trims/models/armor`. 
-
-**Creating Your Resource Pack** <br>
-Copy the file path `assets/[namespace]/textures/trims` from your mod. It is important that the file `[namespace]` has the same name from the mod we are creating textures for. Inside of `/trims` create the folder `backpacks`. This is where we will add our backpack textures
-
-**Creating your Textures** <br>
-The textures for the trims use a gray palette that later gets swapped out with the trim's material. When creating your texture only use values from [this color palette ](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/trim_palette.png). You can also look at my [backpack textures for vanilla trims](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/minecraft/textures/trims/backpacks) for an example. You also can use the [template backpack texture](https://github.com/BeansGalaxy/Beans-Backpacks-2/blob/20.1/assets/resources/textures/entity.png) as a guide for texturing. 
-
-**Naming your texture** <br>
-Name the backpack texture the same as the trim's texture you're referencing. For example, Alex's Caves' Polarity trim texture & path is [`assets/alexscaves/textures/trims/models/armor/polarity.png`](https://github.com/AlexModGuy/AlexsCaves/tree/main/src/main/resources/assets/alexscaves/textures/trims/models/armor) so the backpack texture & path should be [`assets/alexscaves/textures/trims/backpacks/polarity.png`](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/alexscaves/textures/trims/backpacks).
-
-Now reload your resource pack and your trim should be in game!
-
 ## Adding Modded Elytra (WIP)
 
 Add the in-game item id to `elytra_items` to allow any item, modded or vanilla, to be equipped in the Back Slot and grant the player elytra flight.
