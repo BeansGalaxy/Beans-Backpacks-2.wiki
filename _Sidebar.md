@@ -16,6 +16,7 @@
 </h1></details>
 
 <h1><details><summary><a href="Commands">Commands</a></summary>
-<a href="Commands#kinds-of-backpacks">Kinds Of Backpacks</a> <br>
-<a href="Commands#inventory-controls">Inventory Controls</a></h1>
-</details>
+<a href="Commands#give">give</a> <br>
+<a href="Commands#enderdata">enderdata</a> <br>
+<a href="Commands#gamerule">gamerule</a>
+</h1></details>
