@@ -7,8 +7,8 @@
 
 <details><summary><h2><a href="Functionality">Functionality</a></h2></summary>
 
-[[Kinds Of Backpacks|Functionality#kinds-of-backpacks]]
-[[Inventory Controls|Functionality#inventory-controls]]
+**[[Kinds Of Backpacks|Functionality#kinds-of-backpacks]]** <br>
+**[[Inventory Controls|Functionality#inventory-controls]]**
 [[Inventory Controls|Functionality]]
 
 </details>
