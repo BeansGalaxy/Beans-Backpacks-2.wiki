@@ -25,5 +25,5 @@
 <a href="Commands#gamerule">gamerule</a>
 </h2></details>
 
-## [[Custom Backpacks|Custom-Backpacks]]
-## [[Frequently Asked|Frequently-Asked]]
+## [[Creating Custom Backpacks|Custom-Backpacks]]
+## [[Frequently Asked Questions|Frequently-Asked]]
