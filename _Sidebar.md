@@ -1,4 +1,4 @@
-<h2><details><summary><a href="Functionality">Functionality</a></summary>
+<h3><details><summary><a href="Functionality">Functionality</a></summary>
 <a href="Functionality#kinds-of-backpacks">Kinds Of Backpacks</a> <br>
 <a href="Functionality#inventory-controls">Inventory Controls</a> <br>
 <a href="Functionality#placed-backpacks">Placed Backpacks</a> <br>
@@ -6,24 +6,24 @@
 <a href="Functionality#picking-up-items">Picking Up Items</a> <br>
 <a href="Functionality#the-elytra">The Elytra</a> <br>
 <a href="Functionality#ender-backpacks">Ender Backpacks</a>
-</h2></details>
+</h3></details>
 
-<h2><details><summary><a href="Commands">Commands</a></summary>
+<h3><details><summary><a href="Commands">Commands</a></summary>
 <a href="Commands#give">give</a> <br>
 <a href="Commands#enderdata">enderdata</a> <br>
 <a href="Commands#gamerule">gamerule</a>
-</h2></details>
+</h3></details>
 
-<h2><details><summary><a href="Commands">Commands</a></summary>
+<h3><details><summary><a href="Commands">Commands</a></summary>
 <a href="Adding-Modded-Trims##templates">Templates</a> <br>
 <a href="Adding-Modded-Trims#materials">Materials</a>
-</h2></details>
+</h3></details>
 
-<h2><details><summary><a href="Commands">Commands</a></summary>
+<h3><details><summary><a href="Commands">Commands</a></summary>
 <a href="Commands#give">give</a> <br>
 <a href="Commands#enderdata">enderdata</a> <br>
 <a href="Commands#gamerule">gamerule</a>
-</h2></details>
+</h3></details>
 
-## [[Creating Custom Backpacks|Custom-Backpacks]]
-## [[Frequently Asked Questions|Frequently-Asked]]
+### [[Creating Custom Backpacks|Custom-Backpacks]]
+### [[Frequently Asked Questions|Frequently-Asked]]
