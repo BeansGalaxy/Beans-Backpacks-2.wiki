@@ -1,5 +1,5 @@
 ## [[Functionality|Functionality]]
-## [Commands|Commands]]
+## [[Commands|Commands]]
 ## [[Configurations|Configurations]]
 ## [[Adding Modded Trims|Adding-Modded-Trims]]
 ## [[Custom Backpacks|Custom-Backpacks]]
