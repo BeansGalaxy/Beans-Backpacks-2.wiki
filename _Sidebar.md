@@ -1,4 +1,4 @@
-## [Functionality](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Functionality)
+## [[Functionality|Functionality]]
 ## [Commands](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Commands)
 ## [Configurations](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Configurations)
 ## [Adding Modded Trims](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Adding-Modded-Trims)
