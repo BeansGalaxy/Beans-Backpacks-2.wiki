@@ -5,7 +5,7 @@
 ## [[Custom Backpacks|Custom-Backpacks]]
 ## [[Frequently Asked|Frequently-Asked]]
 
-<details><summary><h1 href="Functionality">Hi</h1></summary>
+<details><summary><h2><a href="Functionality">Hi</a></h2></summary>
 
 hi
 
