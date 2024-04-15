@@ -6,6 +6,6 @@
 ## [[Frequently Asked|Frequently-Asked]]
 
 <details><summary><h2><a href="Functionality">Functionality</a></h2></summary>
-### [[Kinds Of Backpacks|Functionality#kinds-of-backpacks]] <br>[[Inventory Controls|Functionality#inventory-controls]] <br>[[Inventory Controls|Functionality]]
+[[Kinds Of Backpacks|Functionality#kinds-of-backpacks]] <br>[[Inventory Controls|Functionality#inventory-controls]] <br>[[Inventory Controls|Functionality]]
 
 </details>
