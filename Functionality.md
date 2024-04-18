@@ -60,6 +60,23 @@ To quickly move items between the inventory and the backpack, hold the **Backpac
 
 To take off the backpack while items are inside you must place the backpack into the world while using **Hotkey + Right Click** on a block or other backpack. If the key bind is bound to the mouse you only need to use the Hotkey button on a block to place it. Right Clicking on a backpack with the hotkey and no other backpack equipped will quickly equip it.
 
+## Pick Block
+
+Using Pick Block will first search your inventory as usual. If nothing is found, it will then search your backpack. Pick block will never fill your backpack with any items. If your inventory is full and there's a match in the backpack, the Pick Block fails and plays a hit sound effect.
+
+## Placing Backpacks
+
+Since by default hot key to place the backpack is bound to sprint, the game makes some checks for the context of the click until it can place the backpack.
+
+| Check | Result |
+|-------|--------|
+| If a backpack wouldn't fit | cancel |
+| If the player is stood still | place |
+| If the item held has a use | cancel |
+| If the block pressed has a use | cancel |
+
+If the checks finish without being canceled then a backpack is created where the player clicked. These checks were put in place to make interactions like running while opening a door feel natural with the backpack hotkey.
+
 ## Placed Backpacks
 
 If you place a Backpack on the side of a block it will hang there until the block is broken or damaged. If you placed it on the top or bottom of a block, or the block it was hanging from is broken, the backpack will react to **gravity, pistons, and float in water**. Backpacks don't move in flowing liquids so you don't have to worry about it floating away. 
