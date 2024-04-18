@@ -1,8 +1,8 @@
 <h3><details><summary><a href="Functionality">Functionality</a></summary>
 <a href="Functionality#kinds-of-backpacks">Kinds Of Backpacks</a> <br>
 <a href="Functionality#inventory-controls">Inventory Controls</a> <br>
-<a href="Functionality#pick-block">Placed Backpacks</a> <br>
-<a href="Functionality#placing-backpacks">Placed Backpacks</a> <br>
+<a href="Functionality#pick-block">Pick Block</a> <br>
+<a href="Functionality#placing-backpacks">Placing Backpacks</a> <br>
 <a href="Functionality#placed-backpacks">Placed Backpacks</a> <br>
 <a href="Functionality#customizations">Customizations</a> <br>
 <a href="Functionality#picking-up-items">Picking Up Items</a> <br>
