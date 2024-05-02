@@ -16,7 +16,7 @@
 <a href="Commands#gamerule">gamerule</a>
 </h3></details>
 
-<h3><details><summary><a href="Commands">Commands</a></summary>
+<h3><details><summary><a href="Commands">Adding Modded Trims</a></summary>
 <a href="Adding-Modded-Trims##templates">Templates</a> <br>
 <a href="Adding-Modded-Trims#materials">Materials</a>
 </h3></details>
