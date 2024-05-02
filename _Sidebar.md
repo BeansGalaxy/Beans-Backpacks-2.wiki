@@ -10,10 +10,9 @@
 <a href="Functionality#ender-backpacks">Ender Backpacks</a>
 </h3></details>
 
-<h3><details><summary><a href="Commands">Commands</a></summary>
-<a href="Commands#give">give</a> <br>
-<a href="Commands#enderdata">enderdata</a> <br>
-<a href="Commands#gamerule">gamerule</a>
+<h3><details><summary><a href="Configurations">Configurations</a></summary>
+<a href="Configurations#mod-loader-config">Mod Loader Config</a> <br>
+<a href="Configurations#data-configurations">Data Pack Config</a>
 </h3></details>
 
 <h3><details><summary><a href="Commands">Adding Modded Trims</a></summary>
