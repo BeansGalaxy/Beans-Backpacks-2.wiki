@@ -61,6 +61,14 @@ Altering these values will change the defaults of their respective gamerule but 
 | `hidden_tabs` | "" | For internal use to save what screens were last present when the player hid the help menu |
 | `tooltip_style` | COMPACT | Changes the appearance of the tooltip shown when hovering over an equipped backpack <br> VANILLA: Simmilar to the bundle's graphic but altered to support more items. <br> COMPACT: Default tooltip. Shows as many items as possible without getting too large <br> INTEGRATED: Displays the backpack's inventory over the minecraft's inventory |
 
+## Translations
+
+This mod is fully translatable, but I only took 3 years of Spanish and failed one of those. If you wanted to help, leave a pull request (or just an issue if you are un-familiar with github) with your lang file and the language translated to and I will add your translations to the mod. 
+
+Here is the [lang file](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/beansbackpacks/lang) for the English translation of the mod. Translations are added through resource packs, if you need any help creating one read [Creating a Resource Pack](https://minecraft.wiki/w/Tutorials/Creating_a_resource_pack) on the minecraft wiki. If you're unsure what to name your lang file, use the in-game locale code according to [this chart](https://minecraft.wiki/w/Language).
+
+Looking through the lang file of my mod you might see symbols like `§7` and `%d`. `§7` is the color translation code used to turn the color of minecraft text a light gray. `%d` is a reference determined by the code, in this case it references the key binds for the Backpack Action hotkey and the Use key.
+
 # Data Configurations
 
 All Data Config has been moved to [`beansbackpacks-common.json5`](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Configurations#item-whitelists) Config. This method will be removed in a update soon but switching over is very straight forward. Make sure you join any world once to generate the new config.
@@ -71,7 +79,7 @@ You should be all set!
 
 ~All of the mod's configuration is handled by vanilla data packs. You can start by using the [Modify Data Template.zip](https://github.com/BeansGalaxy/Beans-Backpacks-2/files/14963880/Modify.Data.Template.zip). If you're curious about more on data packs, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack)~
 
-## Item Lists
+## ~Item Lists~
 
 Once you have your data pack created, add the folders so the structure looks like this.
 ```
@@ -121,7 +129,7 @@ minecraft:iron_chestplate, minecraft:golden_chestplate
 
 Using `!` in front of an item, such as `!minecraft:shulker_box`, removes that item from the list and overrides all other modifications. If you would like to allow shulker boxes to be carried in backpacks, add each variant of the boxes to the `blacklist_items` list, or `!minecraft:elytra` to return the elytra back to it's vanilla functionality.
 
-## Additional Lists
+## ~Additional Lists~
 
 <dl>
 <code>remove_backpack_keys</code>
@@ -134,14 +142,6 @@ Using `!` in front of an item, such as `!minecraft:shulker_box`, removes that it
 leather, gold, iron, netherite, winged, ender
 ```
 
-## Adding Modded Elytra (WIP)
+## ~Adding Modded Elytra (WIP)~
 
 Add the in-game item id to `elytra_items` to allow any item, modded or vanilla, to be equipped in the Back Slot and grant the player elytra flight.
-
-## Translations
-
-This mod is fully translatable, but I only took 3 years of Spanish and failed one of those. If you wanted to help, leave a pull request (or just an issue if you are un-familiar with github) with your lang file and the language translated to and I will add your translations to the mod. 
-
-Here is the [lang file](https://github.com/BeansGalaxy/Beans-Backpacks-2/tree/20.1/common/src/main/resources/assets/beansbackpacks/lang) for the English translation of the mod. Translations are added through resource packs, if you need any help creating one read [Creating a Resource Pack](https://minecraft.wiki/w/Tutorials/Creating_a_resource_pack) on the minecraft wiki. If you're unsure what to name your lang file, use the in-game locale code according to [this chart](https://minecraft.wiki/w/Language).
-
-Looking through the lang file of my mod you might see symbols like `§7` and `%d`. `§7` is the color translation code used to turn the color of minecraft text a light gray. `%d` is a reference determined by the code, in this case it references the key binds for the Backpack Action hotkey and the Use key.
