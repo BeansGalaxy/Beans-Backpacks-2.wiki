@@ -71,7 +71,7 @@ Looking through the lang file of my mod you might see symbols like `§7` and `%d
 
 # Data Configurations
 
-All Data Config has been moved to [`beansbackpacks-common.json5`](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Configurations#item-whitelists) Config. This method will be removed in a update soon but switching over is very straight forward. Make sure you join any world once to generate the new config.
+All Data Config except for [Creating Backpacks](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Custom-Backpacks) has been moved to the [`beansbackpacks-common.json5`](https://github.com/BeansGalaxy/Beans-Backpacks-2/wiki/Configurations#item-whitelists) Config. This method will be removed in a update soon but switching over is very straight forward. Make sure you join any world once to generate the new config.
 
 Joining a world using this outdated method should automatically copy any lists you have and you'll just have to remove the Data-Pack from the world manually. If that didn't work, The Config Item Lists are formatted the same as they were through Data-Packs so copying all the entries in a pack then pasting them into the config should work just fine. Load a world and double check the item lists to see if your items were written correctly. 
 
