@@ -1,7 +1,7 @@
 # `beansbackpacks-common.json5`
 
 ## Maximum Stacks
-Edit the maximum stacks of each backpack-like container. Note that there isn't a field for **Iron, Gold, or Netherite** since Gold and Netherite Backpacks are both variants of the Iron Backpack & data driven through data-packs. Changing `metal_max_stacks` will alter the size of ***all*** metal backpacks if they are not defined in their data ae. Gold Backpacks. As of 0.27-v2 there is no way to alter the size of Netherite Backpacks. (Coming Soon)
+Edit the maximum stacks of each backpack-like container. Note that there isn't a field for **Iron, Gold, or Netherite** since Gold and Netherite Backpacks are both variants of the Iron Backpack & data driven through data-packs. Changing `metal_max_stacks` will alter the size of ***all*** metal backpacks if they are not defined in their data ae. Gold Backpacks.
 
 |  name  |  value range  |  default |
 |-------|--------|--------|
@@ -11,6 +11,34 @@ Edit the maximum stacks of each backpack-like container. Note that there isn't a
 | `metal_max_stacks` | 1 -> 64 | 7 |
 | `pot_max_stacks` | 1 -> 128 | 128 |
 | `cauldron_max_buckets` | 1 -> 128 | 24 |
+
+### `data_driven_overrides`
+If a backpack is added through data *(Netherite & Gold Backpacks)* you can alter their max size using this setting. In your config file there should already be an example that you can enable by removing the `//` before their entry. If you have any other backpacks added through data, in game enable Advanced Tooltips (F3 + H) to see a backpack item's `backpack_id` at the bottom of their tooltip. 
+
+If I wanted Gold Backpacks to have a `max_stacks` of 12, my config would look like this:
+```json5
+  "data_driven_overrides": {         // If a backpack is Data-Driven, find it's 'backpack_id' with F3 + H
+    "gold": 12
+    //"netherite": 11
+  }
+```
+Comma's mark the ends and beginnings of new entries so make sure you have a comma when there is another entry and no comma when there isn't.
+
+## Item Whitelists
+Use F3 + H to enable Advanced Tooltips to get the id of an item. If they are a vanilla item then they do not need the `minecraft:` before but it wont hurt. Each entry should be separated with a comma `,`. If the item is not found when loading the config it will be moved to the end of the list.
+
+|        name          |  description  |
+|----------------------|---------------|
+| `disable_chestplate` | Items can be worn on the back & not as equipment. Item does not keep functioning or rendering on the back. |
+| `disables_back_slot` | If any items are in armor/trinkets/curios slots then back equipment is not rendered. |
+| `elytra_items`       | Cannot be worn with Winged Backpack & other backpacks will be positioned off the player's back |
+| `blacklist_items`    | Cannot be stored in any backpack-like inventory | 
+
+## Miscellaneous
+
+|             name            | default |  description  |
+|-----------------------------|---------|---------------|
+| `always_disables_back_slot` |  false  | The backpack will never render on the player's back & cannot be accessed when equipped by other players |
 
 ## Gamerules
 
@@ -35,7 +63,13 @@ Altering these values will change the defaults of their respective gamerule but 
 
 # Data Configurations
 
-All of the mod's configuration is handled by vanilla data packs. You can start by using the [Modify Data Template.zip](https://github.com/BeansGalaxy/Beans-Backpacks-2/files/14963880/Modify.Data.Template.zip). If you're curious about more on data packs, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack). 
+All Data Config has been moved to `beansbackpacks-common.json5` Config. This method will be removed in a update soon but switching over is very straight forward. 
+
+Joining a world using this outdated method should automatically copy any lists you have and you'll just have to remove the Data-Pack from the world manually. If that didn't work, The Config Item Lists are formatted the same as they were through Data-Packs so copying all the entries in a pack then pasting them into the config should work just fine. Load a world and double check the item lists to see if your items were written correctly. 
+
+You should be all set!
+
+~All of the mod's configuration is handled by vanilla data packs. You can start by using the [Modify Data Template.zip](https://github.com/BeansGalaxy/Beans-Backpacks-2/files/14963880/Modify.Data.Template.zip). If you're curious about more on data packs, read through the minecraft wiki's [Tutorials/Creating a data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack)~
 
 ## Item Lists
 
