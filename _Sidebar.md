@@ -13,7 +13,7 @@
 <h3><details><summary><a href="Configurations">Configurations</a></summary>
 <a href="Configurations#beansbackpacks-commonjson5">Common Config</a> <br>
 <a href="Configurations#beansbackpacks-clientjson5">Client Config</a> <br>
-<a href="Configurations#data-configurations">Data Pack Config</a>
+<a href="Configurations#translations">Modifying Translations</a>
 </h3></details>
 
 <h3><details><summary><a href="Commands">Adding Modded Trims</a></summary>
