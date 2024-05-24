@@ -97,6 +97,10 @@ While wearing a backpack picking up items work a little differently. Here are th
 3. Find an empty slot in the **Inventory**.
 4. Find any room in the **Backpack**.
 
+## Locking The Backpack
+
+A backpack lock is crafted with a tripwire hook and a gold nugget. Right clicking a backpack you placed will lock it and other players cannot equip it or open it. It can still be broken but take 8 hits to break it instead of the usual 3. To unlock the backpack, shift right click and the lock will be returned to you.
+
 ## The Elytra
 
 Elytra's can be worn in the Back Slot, if you have an Elytra equipped in the Chestplate Slot you cannot equip a backpack. If you're looking to return elytra's back to its original functionality or add modded elytra items to the Back Slot, Check out [[Item Lists|Configurations#item-lists]] on the Configurations page for a guide.
