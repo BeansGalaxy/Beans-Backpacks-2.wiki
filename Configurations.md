@@ -24,6 +24,19 @@ If I wanted Gold Backpacks to have a `max_stacks` of 12, my config would look li
 ```
 Comma's mark the ends and beginnings of new entries so make sure you have a comma when there is another entry and no comma when there isn't.
 
+### `item_weight_override`
+An Item Weight is calculated to determine how full a backpack is. Each entry should be their item's in-game id (if it's a vanilla item, `minecraft:` isn't necessary) followed by a whole number you wish the item to be equal to. For example Ender Pearls stack to 16 and chestplates stack to 1, re-writing those values would look like...
+```json5
+  "item_weight_override": {         // Stored items will act like they stack to the declared whole number
+    "ender_pearl": 16,
+    "iron_chestplate": 64,
+    "all": 1
+  }
+```
+Although Iron Chestplates stack to 1, they take up 64 items worth of space and should be written as so. If you would like to alter every item at once, you can add the entry `all` which overrides every item to act as if it stacked to that.
+
+Double check your commas mark when there's another entry in the list and you should be good to go!
+
 ## Item Whitelists
 Use F3 + H to enable Advanced Tooltips to get the id of an item. If they are a vanilla item then they do not need the `minecraft:` before but it wont hurt. Each entry should be separated with a comma `,`. If the item is not found when loading the config it will be moved to the end of the list.
 
