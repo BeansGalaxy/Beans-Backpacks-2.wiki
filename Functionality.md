@@ -58,7 +58,7 @@ Place your Backpack item in the new Back Slot, it'll be found in-between the fee
 
 To quickly move items between the inventory and the backpack, hold the **Backpack Action hotkey + Left Click**. The Backpack Action hotkey defaults to the key you have bound to sprint. If you would prefer another key you can change it in the key binds screen. Changing the key bind to anything on the mouse instantly moves the item.
 
-To take off the backpack while items are inside you must place the backpack into the world while using **Hotkey + Right Click** on a block or other backpack. If the key bind is bound to the mouse you only need to use the Hotkey button on a block to place it. Right Clicking on a backpack with the hotkey and no other backpack equipped will quickly equip it.
+To take off the backpack while items are inside you must place the backpack into the world while using **Hotkey + Right Click** on a block or other backpack. If the key bind is bound to the mouse, or if `instant_place` in the config is set to true, you only need to use the Hotkey button on a block to place it. Right Clicking on a backpack with the hotkey and no other backpack equipped will quickly equip it.
 
 ## Pick Block
 
