@@ -97,9 +97,10 @@ While wearing a backpack picking up items work a little differently. Here are th
 3. Find an empty slot in the **Inventory**.
 4. Find any room in the **Backpack**.
 
-## Locking The Backpack
+## Locking The Backpack & Other Containers
 
-A backpack lock is crafted with a tripwire hook and a gold nugget. Right clicking a backpack you placed will lock it and other players cannot equip it or open it. It can still be broken but take 8 hits to break it instead of the usual 3. To unlock the backpack, shift right click and the lock will be returned to you.
+A lock is crafted with a tripwire hook and a gold nugget. Right clicking a backpack you placed will lock it and other players cannot equip it or open it. It can still be broken but take 8 hits to break it instead of the usual 3. To unlock the backpack, shift right click and the lock will be returned to you. Locks can also be used to lock all kinds on containers in the game (Chests, Furnaces, Barrells). Locking a container consumes the lock and cannot be removed unless the block is broken.
+If the container is locked, only the player who locked it can access it.
 
 ## The Elytra
 
