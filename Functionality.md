@@ -18,7 +18,7 @@ There are 8 different backpacks: Leather, Iron, Gold, Netherite, Decorated Pots,
 </dd>
 <strong>Netherite</strong>
 <dd>
-     Holds 9 stacks of items <br>
+     Holds 11 stacks of items <br>
      Trimmable <br>
      Fire-Resistant
 </dd>
